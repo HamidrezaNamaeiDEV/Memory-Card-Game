@@ -2,7 +2,7 @@
   <div class="min-h-screen  bg-slate-950 text-slate-100">
     <div class="max-w-6xl mx-auto px-4 py-8">
       <div class="flex items-center justify-between gap-4">
-        <h1 class="text-2xl sm:text-3xl font-bold">Memory Matching (دو پلیر)</h1>
+        <h1 class="text-2xl font-game sm:text-6xl font-bold mx-auto tracking-widest text-cyan-400">بازی حافظه کارتی</h1>
 
         <div class="flex gap-2">
           <button

@@ -1,1 +1,14 @@
 @import "tailwindcss";
+
+@font-face {
+    font-family: "A-Mosalas";
+    src: url("./fonts/A-Mosalas.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+body{
+  font-family: "A-Mosalas";
+}
+.font-game {
+  font-family: "A-Mosalas";
+}

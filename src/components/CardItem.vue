@@ -133,7 +133,7 @@ const styleVars = computed(() => ({
 
 .matched-text {
   margin: 0;
-  font-size: 0.8rem;
+  font-size: 0.6rem;
   opacity: 0.95;
 }
 
