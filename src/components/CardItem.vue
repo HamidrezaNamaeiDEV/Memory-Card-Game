@@ -25,7 +25,6 @@ const styleVars = computed(() => ({
       <!-- FRONT -->
       <div class="flip-card-front" :class="{ matched: card.matched }">
         <div class="front-badge"></div>
-        <p class="title">MEMORY</p>
         <p class="subtitle">Tap</p>
       </div>
 
@@ -100,12 +99,6 @@ const styleVars = computed(() => ({
   color: white;
 }
 
-.title {
-  font-size: 0.9rem;
-  font-weight: 900;
-  margin: 0;
-  letter-spacing: 0.6px;
-}
 
 .subtitle {
   margin: 0;
